@@ -169,14 +169,94 @@ Breaking through the chains
 Lost in the sound we create
 This moment can't wait`,
     chords: `[Verse 1]
-Em        D         A         Bm
-Neon lights paint the sky
-Em        D         A         Bm
-Electric waves passing by
-Em        D         A         Bm
-Feel the rhythm in the air
-Em        D         A         Bm
-Digital love everywhere
+E         Esus        E         Esus
+Maaliwalas na kalangitan
+E         Esus         E         Esus
+Hatid sa aki’y kapayapaan 
+E         Esus          E        Esus
+Namamalas kahit sa tag-araw 
+E         Esus           E      Esus
+Nananatili panaho’y magbago man
+
+[Pre-Chorus]
+              D
+At kahit na sa tag-ulan
+           A/C#
+Indak ay ilalaan
+        B
+Puso ay hahayaan
+         A
+Sa’yong layon sasayaw
+
+              D
+At kahit na sa tag-ulan
+          A/C#
+Indak ay ilalaan
+            B
+Puso ay hahayaan
+         A
+Sa’yong layon
+
+[Chorus]
+     E      D
+Sasayaw sa buhos ng ulan 
+   A/C#           A
+Magtitiwala sa Iyo
+      E                        F#
+Sa tag-araw, o sa tag-ula’y napatunayang
+D                              A
+‘Di nagbabago ang pag-ibig Mo
+
+[Verse 2]
+Iyong bumuhos agos ng katuwiran
+At mahugasan ang pusong sugatan
+Kaligayahan ang makakamtan 
+Bahaghari ang nasa hangganan
+
+[Pre-Chorus]
+Sa panahon ng tag-ulan
+Indak ay ilalaan
+Puso ay hahayaan
+Sa’yong layon sasayaw
+
+Sa panahon ng tag-ulan
+Indak ay ilalaan
+Puso ay hahayaang
+Sa’yong layon 
+
+[Chorus]
+     E      D
+Sasayaw sa buhos ng ulan 
+   A/C#           A
+Magtitiwala sa Iyo
+      E                        F#
+Sa tag-araw, o sa tag-ula’y napatunayang
+D                              A
+‘Di nagbabago ang pag-ibig Mo
+
+     E      D
+Sasayaw sa buhos ng ulan 
+   A/C#           A
+Magtitiwala sa Iyo
+      E                        F#
+Sa tag-araw, o sa tag-ula’y napatunayang
+D                              A
+‘Di nagbabago ang pag-ibig Mo
+
+[Instrumental]
+E - D - A/C# - A
+E - D - A/C# - B
+
+[Pre-Chorus]
+Sa panahon ng tag-ulan
+Indak ay ilalaan
+Puso ay hahayaan
+Sa’yong layon sasayaw
+
+Sa panahon ng tag-ulan
+Indak ay ilalaan
+Puso ay hahayaan
+Sa’yong layon
 
 [Chorus]
 G         D         A         Bm

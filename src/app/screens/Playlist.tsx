@@ -1,7 +1,6 @@
-import { useParams } from 'react-router';
+import { useParams } from 'react-router-dom';
 import { Header } from '../components/Header';
-import { TrackItem } from '../components/TrackItem';
-import { mockPlaylists } from '../data/mockData';
+import { mockPlaylists, formatDuration } from '../data/mockData';
 import { Play, Shuffle, MoreVertical } from 'lucide-react';
 import { usePlayer } from '../context/PlayerContext';
 import { motion } from 'motion/react';
@@ -80,18 +79,38 @@ export function Playlist() {
 
         {/* Track List */}
         <div className="px-4 lg:px-12 pb-6">
-          <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-1">
-            {playlist.tracks.map((track, index) => (
-              <motion.div
-                key={track.id}
-                initial={{ opacity: 0, x: -20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: index * 0.05 }}
-              >
-                <TrackItem track={track} showAlbumCover={false} index={index} />
-              </motion.div>
-            ))}
-          </div>
+          {playlist.tracks.length === 0 ? (
+            <div className="text-center py-16 text-neutral-500 dark:text-neutral-400">
+              No songs available for this playlist.
+            </div>
+          ) : (
+            <div className="space-y-2">
+              {playlist.tracks.map((track, index) => (
+                <motion.div
+                  key={track.id}
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: index * 0.03 }}
+                  className="flex items-center gap-3 p-3 rounded-lg hover:bg-neutral-100 dark:hover:bg-neutral-800/50 transition-colors"
+                >
+                  <div className="w-8 text-center text-neutral-500 dark:text-neutral-400">
+                    {index + 1}
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <h4 className="text-neutral-900 dark:text-white truncate">
+                      {track.title}
+                    </h4>
+                    <p className="text-sm text-neutral-600 dark:text-neutral-400 truncate">
+                      {track.artist}
+                    </p>
+                  </div>
+                  <span className="text-sm text-neutral-600 dark:text-neutral-400">
+                    {formatDuration(track.duration)}
+                  </span>
+                </motion.div>
+              ))}
+            </div>
+          )}
         </div>
       </motion.div>
     </div>

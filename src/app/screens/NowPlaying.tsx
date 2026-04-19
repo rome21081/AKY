@@ -292,6 +292,14 @@ export function NowPlaying() {
                         {currentTrack.spotify}
                       </a>
                     </div>
+                    {currentTrack.credits && (
+                      <div>
+                        <p className="text-sm text-neutral-400">Credits</p>
+                        <div className="text-white whitespace-pre-wrap">
+                          {currentTrack.credits}
+                        </div>
+                      </div>
+                    )}
                   </div>
                 </div>
               </motion.div>
@@ -317,6 +325,7 @@ export function NowPlaying() {
                 className="space-y-4"
               >
                 <h3 className="text-xl mb-4">Chords</h3>
+                
                 <div className="whitespace-pre font-mono text-sm text-violet-300 leading-relaxed bg-neutral-900/50 p-6 rounded-xl overflow-x-auto">
                   {currentTrack.chords}
                 </div>

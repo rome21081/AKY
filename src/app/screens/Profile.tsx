@@ -22,40 +22,14 @@ export function Profile() {
           </div>
           <div>
             <h2 className="text-2xl lg:text-3xl text-neutral-900 dark:text-white">
-              Music User
+              AKY SONGS
             </h2>
             <p className="text-neutral-600 dark:text-neutral-400">
-              music.user@example.com
+              AWIT KAY YAHWEH
             </p>
           </div>
 
-          {/* Stats */}
-          <div className="flex justify-center gap-8 lg:gap-12 pt-4">
-            <div className="text-center">
-              <div className="text-2xl lg:text-3xl text-neutral-900 dark:text-white">
-                127
-              </div>
-              <div className="text-sm text-neutral-600 dark:text-neutral-400">
-                Playlists
-              </div>
-            </div>
-            <div className="text-center">
-              <div className="text-2xl lg:text-3xl text-neutral-900 dark:text-white">
-                1.2K
-              </div>
-              <div className="text-sm text-neutral-600 dark:text-neutral-400">
-                Liked Songs
-              </div>
-            </div>
-            <div className="text-center">
-              <div className="text-2xl lg:text-3xl text-neutral-900 dark:text-white">
-                89
-              </div>
-              <div className="text-sm text-neutral-600 dark:text-neutral-400">
-                Following
-              </div>
-            </div>
-          </div>
+         
         </div>
 
         {/* Menu */}
